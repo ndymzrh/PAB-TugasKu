@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "978881611270",
+    "project_id": "tasks-61f2e",
+    "storage_bucket": "tasks-61f2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978881611270:android:60827594f543fcc645e587",
+        "android_client_info": {
+          "package_name": "com.nm.tugasku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7l0R9UZTq6s_iQO30moGTTdHKsGc3kuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

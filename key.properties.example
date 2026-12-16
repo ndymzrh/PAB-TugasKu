@@ -1,0 +1,4 @@
+storeFile=tugasku-release.jks
+storePassword=GANTI_PASSWORD_KEYSTORE
+keyAlias=tugasku
+keyPassword=GANTI_PASSWORD_KEY

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Kartu tugas -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,28 H70 A6,6 0 0 1 76,34 V74 A6,6 0 0 1 70,80 H38 A6,6 0 0 1 32,74 V34 A6,6 0 0 1 38,28 Z" />
+    <!-- Centang -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,46 L45,51 L54,41"
+        android:strokeColor="#4F46E5"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Garis teks -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60,45 H68 M40,62 H68 M40,70 H58"
+        android:strokeColor="#4F46E5"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+</vector>
